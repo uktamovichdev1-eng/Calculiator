@@ -1,0 +1,80 @@
+.contanier {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calc-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  height: 500px;
+  background-color: #1e233a;
+  border-radius: 12px;
+}
+
+.btn-page {
+  display: grid;
+  grid-template-columns: repeat(4, 3fr);
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 20px;
+}
+.btn-page button {
+  padding: 20px;
+  border-radius: 12px;
+  width: 60px;
+  height: 60px;
+  background-color: #1A1D2E;
+  color: white;
+  font-size: 25px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  transition: 500ms;
+}
+
+.input-page {
+  margin-top: 15px;
+  position: relative;
+  width: 270px;
+  height: 150px;
+  background-color: #1A1D2E;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+textarea {
+  background-color: transparent;
+  padding: 5px;
+  border: none;
+  width: 90%;
+  height: 90%;
+  border-radius: 12px;
+  outline: none;
+  text-align: end;
+  color: white;
+  font-size: 20px;
+  font-family: sans-serif;
+  resize: none;
+}
+
+button:hover {
+  background-color: rgb(44.4166666667, 49.5416666667, 78.5833333333);
+  transform: scale(1.05);
+  transition: 500ms;
+}
+
+button:active {
+  background-color: rgb(27.8416666667, 31.0541666667, 49.2583333333);
+}/*# sourceMappingURL=style.css.map */
